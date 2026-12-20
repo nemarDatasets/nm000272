@@ -1,0 +1,4 @@
+1.1.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 120 calibration, inference, and extra-session recordings across 22 subjects in lossless float32 BrainVision format (acq-calib alias for reserved mne-bids token).
+  - Archived prior v1.0.6 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.6/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
