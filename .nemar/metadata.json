@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Romani et al. 2025 — BrainForm: a Serious Game for BCI Training and Data Collection (P300 ERP, University of Trento)",
-  "description": "This dataset contains scalp EEG recordings from 22 participants who played BrainForm, a gamified P300 event-related potential brain-computer interface built for scalable data collection with consumer hardware and a minimal setup. Participants completed repeated runs of a P300 spelling/selection task at two task complexities. The data support study of BCI skill acquisition across sessions and of how different visual stimulation textures affect perception and performance.",
-  "methods_description": "Participants performed repeated runs of a P300 oddball/speller-style selection task embedded in a serious game, using a within-subject design with multiple runs and two task complexities. EEG was recorded with consumer-grade hardware and a minimal setup.",
+  "description": "This dataset contains scalp EEG recordings from 22 participants who used BrainForm, a gamified P300 event-related potential brain-computer interface designed for scalable data collection with consumer hardware and a minimal setup. Participants completed repeated runs of a P300 selection/spelling task. The data support study of BCI skill acquisition across sessions and of the effects of different visual stimulation textures.",
+  "methods_description": "Participants performed repeated runs of a P300 oddball/speller task embedded in a serious game, using two task complexities in a within-subject design. EEG was recorded with consumer hardware and converted to BIDS in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,23 +17,23 @@
       "term": "EEG"
     },
     {
+      "term": "P300"
+    },
+    {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Event-Related Potentials, P300",
+      "term": "Event-Related Potentials"
+    },
+    {
+      "term": "Serious Games"
+    },
+    {
+      "term": "Machine Learning",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
-    },
-    {
-      "term": "serious game"
-    },
-    {
-      "term": "BCI training"
-    },
-    {
-      "term": "machine learning"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
     }
   ],
   "related_identifiers": [
@@ -64,16 +64,18 @@
     "eeg"
   ],
   "sizes": [
-    "232 MB (182 files)"
+    "405 MB (422 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "08ed4a7c44c34aaf4fc2f09d95f104636c8790fecccb016328bf68c8e703ec6b"
+  "source_hash": "de00b747d7682809647e9537883e3689efeccd619f8547b500f4cea72ae8d0b4"
 }
