@@ -22,6 +22,7 @@
 	},
 	"Description": "Event annotations for p300 task (NonTarget, Target).",
 	"StimulusPresentation": {
+		"SoftwareName": "BrainForm (Unity 2022.3 + Unicorn SDK)",
 		"StimulusType": "flickering",
 		"StimulusModalities": [
 			"visual"

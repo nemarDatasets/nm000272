@@ -25,10 +25,18 @@
     "Serious Games",
     "Human factors"
   ],
-  "Version": "1.0.6",
+  "Version": "1.1.0",
   "SourceDatasets": [
     {
       "DOI": "doi:10.48550/arXiv.2510.10169"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "CodeURL": "https://github.com/NeuroTechX/moabb",
+      "Name": "moabb",
+      "Description": "Mother of All BCI Benchmarks",
+      "Version": "1.8.0"
     }
   ]
 }

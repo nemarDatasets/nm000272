@@ -48,3 +48,7 @@ BIDS tools were used only for standardisation, not as the source of the data.
 ## License
 
 CC-BY-4.0 (see `dataset_description.json`).
+
+## Version 1.1.0 (2026-12-20)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`11005f45`): Rebuilt all 120 calibration, inference, and extra-session recordings across 22 subjects in lossless float32 BrainVision format (acq-calib alias for reserved mne-bids token). Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.6 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.6/`.
